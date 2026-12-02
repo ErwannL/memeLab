@@ -8,8 +8,11 @@
 ## Ascendrya
 - RPG idle pixel art en petite fenêtre de bureau : le héros joue SEUL. Éviter les blagues « encore une partie ».
 - « Singerie » = positif (une dinguerie), jamais « le jeu est nul » ni « les joueurs sont mauvais ».
-- Validés : 1 Énorme, 2 Ça commence à me brancher, 3 C'est un peu cool, 4 Oh Seigneur (mise à jour).
-- Refusés : « T'as été mauvais » (message négatif), 5 « encore UNE partie » (pas un idle).
+- Validés : 1 Énorme, 2 Ça commence à me brancher, 3 C'est un peu cool, 4 Oh Seigneur (mise à jour),
+  5 Keep pushing (à mon héros avant de dormir), Distracted Boyfriend, Deux boutons, Stonks.
+- Chaque mème doit NOMMER Ascendrya, et ne jamais dire que le jeu abîme le PC ou est mauvais.
+- Refusés : « T'as été mauvais » (message négatif), 5 « encore UNE partie » (pas un idle),
+  Cerveau v1 (ne citait pas Ascendrya), This is Fine v1 (« Ascendrya crame le PC »).
 
 ## Sources
 - Tenor accessible ; Giphy, imgflip bloqués.
