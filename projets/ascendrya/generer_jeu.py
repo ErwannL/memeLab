@@ -73,32 +73,31 @@ fr = bande("colossus_death.png")
 p = sauver_brut(sprite_sur_fond(fr, 3), [140] * (len(fr) - 1) + [1500], "colosse")
 bandeau(p, "Le World Boss après une nuit entière d'Ascendrya en fond", f"{O}/j1_world_boss.gif")
 
-# 2. Le héros qui enchaîne les attaques
-poses = ["idle", "idle2", "attack1", "attack2", "attack3", "attack1", "attack2", "attack3", "victory", "victory"]
-p = sauver_brut(scene_heros(poses), [200, 200, 110, 110, 160, 110, 110, 160, 500, 500], "attaque")
-bandeau(p, "Mon héros Ascendrya pendant que je suis en réunion Teams", f"{O}/j2_reunion.gif")
+# 2. Le vrai combat filmé dans le jeu (forge/capture/ascendrya.mjs)
+bandeau(f"{A}/capture/combat.gif", "Mon héros Ascendrya pendant que je suis en réunion Teams",
+        f"{O}/j2_reunion.gif")
 
-# 3. Le héros qui avance tout seul dans la campagne
-poses = ["walk1", "walk2", "walk3", "walk4"] * 6
-p = sauver_brut(scene_heros(poses, decal_par_image=8), [110] * len(poses), "marche")
-bandeau(p, "Mon héros qui avance dans la campagne pendant que je fais la vaisselle", f"{O}/j3_vaisselle.gif")
+# 3. La troupe qui avance dans la campagne (même capture, passage en marche)
+bandeau(f"{A}/capture/marche.gif",
+        "Mon héros qui avance dans la campagne pendant que je fais la vaisselle", f"{O}/j3_vaisselle.gif")
 
-# 4. Écran « retour hors ligne » + Sylvain ÉNORME
-ecran = Image.open(f"{A}/compact-offline.png").convert("RGB")
+# 4. Vrai écran « retour hors ligne » après 8h (forge/capture/ascendrya-horsligne.mjs), zoomé, + Sylvain ÉNORME
+ecran = Image.open(f"{A}/horsligne-8h.png").convert("RGB")
+ecran = ecran.crop((0, 0, ecran.size[0], 335))  # récit du camp + 8 h 00 min + gains (or, XP, gemmes)
 syl = Image.open(f"{S}/enorme.gif")
-W = 400
+W = 600
 ecran = ecran.resize((W, int(ecran.size[1] * W / ecran.size[0])), Image.LANCZOS)
 out, du = [], []
 for x in ImageSequence.Iterator(syl):
     du.append(x.info.get("duration", 80))
     x = x.convert("RGB")
     x = x.resize((W, int(x.size[1] * W / x.size[0])), Image.LANCZOS)
-    c = Image.new("RGB", (W, ecran.size[1] + x.size[1]), "white")
+    c = Image.new("RGB", (W, ecran.size[1] + x.size[1] + 8), (26, 18, 38))
     c.paste(ecran, (0, 0))
-    c.paste(x, (0, ecran.size[1]))
+    c.paste(x, (0, ecran.size[1] + 8))
     out.append(c)
 p = sauver_brut(out, du, "reveil")
-bandeau(p, "Moi au réveil quand j'ouvre Ascendrya :", f"{O}/j4_reveil.gif")
+bandeau(p, "Moi après 8h de dodo quand j'ouvre Ascendrya :", f"{O}/j4_reveil.gif")
 
 # 5. Le Roi des Cendres qui encaisse puis tombe
 fr = bande("ash_king_hurt.png") + bande("ash_king_death.png")

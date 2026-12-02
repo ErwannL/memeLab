@@ -14,6 +14,13 @@
 - Refusés : « T'as été mauvais » (message négatif), 5 « encore UNE partie » (pas un idle),
   Cerveau v1 (ne citait pas Ascendrya), This is Fine v1 (« Ascendrya crame le PC »).
 
+## Assets du jeu (dépôt idleproject)
+- Le héros est dessiné en couches (corps + casque + cape + arme) : NE PAS utiliser hero_*.png seul (pas de tête).
+  Filmer le vrai jeu : `node forge/capture/ascendrya.mjs ../idleproject <dossier> 45 60`
+  Écran hors ligne réel : `node forge/capture/ascendrya-horsligne.mjs ../idleproject sortie.png 8`
+- Les World Boss (world-boss/*.png, bandes d'images) marchent très bien seuls. Validés : Colosse, Roi des Cendres.
+- Écrans du jeu : zoomer sur la partie utile, sinon illisible.
+
 ## Sources
 - Tenor accessible ; Giphy, imgflip bloqués.
 - Modèles classiques : raw.githubusercontent.com/jacebrowning/memegen/main/templates/<id>/
