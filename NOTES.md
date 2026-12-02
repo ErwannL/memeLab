@@ -24,3 +24,9 @@
 ## Sources
 - Tenor accessible ; Giphy, imgflip bloqués.
 - Modèles classiques : raw.githubusercontent.com/jacebrowning/memegen/main/templates/<id>/
+
+## Vidéos réseaux (TikTok, YouTube Shorts, X)
+- Format : MP4 vertical 1080x1920, 7-8 s, texte haut blanc / bas jaune, vraie musique du jeu.
+- `node forge/capture/ascendrya-video.mjs ../idleproject templates/ascendrya/video` : films (partie neuve + fin) + musique/sfx (wav, moteur audio du jeu).
+- `python3 projets/ascendrya/generer_videos.py` (forge/video.py) : montage ffmpeg.
+- Éviter les exposants Unicode (⁸⁰) : la police ne les a pas tous.
